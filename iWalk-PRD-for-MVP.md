@@ -94,7 +94,7 @@ IMAGES
 * If recording  has been running for 1 hour: After 1 hour: “You’ve been walking for 1 hour.  Don’t forget to stop your walk recording if you’re done!”
 * If recording has been running for 2 hours: After 2 hours: “You’ve been walking for 2 hours. Your walk recording will automatically stop in 30 minutes.”
 
-Banners
+## Banners
 * Before competition: Get ready to start the challenge! On July 1 your step total will reset and your steps will start being counted towards winning prizes. 
 * During competition: Current Walking Challenge: May 15 - June 15
 * After competition: Congratulations on all of that great walking! You will be receive an email if you are a top walker and have won a prize! The challenge is now over but you can keep using the app to track your steps.
